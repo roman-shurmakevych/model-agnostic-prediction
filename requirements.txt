@@ -1,0 +1,8 @@
+tensorflow
+pandas
+Pillow
+scikit-image
+setuptools
+torchvision
+torch
+keras 
